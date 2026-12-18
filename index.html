@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PROF DR SAMAA · MSK Revision 2026</title>
+<meta name="theme-color" content="#05060a">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="MSK revision 2026 — 35 MCQs, upper limb and lower limb.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+
+:root{
+--bg:#05060a;--ink:#f3f5ff;--dim:#98a0bb;--dim2:#6c7590;
+--line:rgba(160,175,255,.12);--line2:rgba(170,185,255,.24);
+--acc:#8b6bff;--acc2:#2fe6c8;--warm:#ffcf8a;
+--safe:env(safe-area-inset-bottom,0px);
+--spring:cubic-bezier(.22,1.2,.3,1);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:'Space Grotesk',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{min-height:100vh;min-height:100dvh}
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bg i{position:absolute;border-radius:50%;filter:blur(64px);will-change:transform}
+.b1{width:70vw;height:70vw;left:-22vw;top:-16vw;background:radial-gradient(circle at 35% 35%,#7c5cff,transparent 68%);opacity:.55;animation:dr1 26s ease-in-out infinite}
+.b2{width:62vw;height:62vw;right:-24vw;top:20vh;background:radial-gradient(circle at 55% 45%,#00c2a8,transparent 68%);opacity:.34;animation:dr2 34s ease-in-out infinite}
+.b3{width:80vw;height:80vw;left:6vw;bottom:-34vh;background:radial-gradient(circle at 50% 50%,#3d6bff,transparent 70%);opacity:.3;animation:dr3 40s ease-in-out infinite}
+@keyframes dr1{50%{transform:translate3d(7vw,6vh,0) scale(1.14)}}
+@keyframes dr2{50%{transform:translate3d(-8vw,9vh,0) scale(1.1)}}
+@keyframes dr3{50%{transform:translate3d(5vw,-7vh,0) scale(1.08)}}
+.grain{position:absolute;inset:-60%;opacity:.05;mix-blend-mode:overlay;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+animation:gr 7s steps(5) infinite}
+@keyframes gr{20%{transform:translate3d(-2%,1%,0)}40%{transform:translate3d(1%,-2%,0)}60%{transform:translate3d(-1%,-1%,0)}80%{transform:translate3d(2%,1%,0)}}
+.wrap{position:relative;z-index:1;max-width:540px;margin:0 auto;padding:20px 17px calc(30px + var(--safe))}
+
+/* ---------- header ---------- */
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}
+.kicker{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim2)}
+.chip{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.05em;color:#d5dcff;border:1px solid var(--line2);border-radius:999px;padding:5px 10px;background:rgba(140,160,255,.08)}
+h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:47px;line-height:.95;letter-spacing:-.02em;margin:0 0 9px}
+h1 em{font-style:italic;background:linear-gradient(100deg,#cbb9ff,#7ef3dd 55%,#ffd9a0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--dim);font-size:12.5px;margin:0 0 16px;line-height:1.45;letter-spacing:.01em}
+.rise{animation:rise .55s var(--spring) both;animation-delay:var(--d,0ms)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* ---------- hero dial ---------- */
+.hero{position:relative;border-radius:26px;padding:14px 14px 12px;background:linear-gradient(160deg,rgba(32,36,62,.78),rgba(11,13,22,.74));border:1px solid var(--line);overflow:hidden;margin-bottom:16px;box-shadow:0 22px 60px -34px rgba(90,80,255,.9)}
+.heroin{position:relative;display:flex;align-items:center;gap:4px}
+.hstats{flex:1;display:flex;flex-direction:column;gap:11px;padding-left:2px}
+.hs b{display:block;font-size:21px;font-weight:700;letter-spacing:-.02em;line-height:1}
+.hs span{display:block;margin-top:4px;font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.19em;text-transform:uppercase;color:#7d88ab}
+.hero:before{content:'';position:absolute;inset:-45%;background:conic-gradient(from 0deg,transparent 0deg,rgba(139,107,255,.22) 60deg,transparent 140deg,rgba(47,230,200,.18) 230deg,transparent 320deg);animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.dial{position:relative;display:block;width:170px;flex:none;height:auto;overflow:visible}
+.dnum{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;fill:#fff;letter-spacing:-.03em}
+.dsub{font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.2em;fill:#8f9ac0}
+.dring{fill:none;stroke-linecap:round}
+.dnode{transition:r .4s ease,opacity .4s ease}
+.heroleg{display:flex;gap:6px;justify-content:center;margin:2px 0 6px}
+.heroleg span{font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.16em;color:#7e88ab;text-transform:uppercase}
+.heroleg span b{color:#cfd8ff;font-weight:500}
+
+/* ---------- resume ---------- */
+.resume{position:relative;display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1px solid rgba(160,140,255,.45);border-radius:20px;padding:13px 14px;margin-bottom:16px;background:linear-gradient(120deg,rgba(139,107,255,.24),rgba(47,230,200,.1));color:inherit;font:inherit;overflow:hidden;cursor:pointer}
+.resume:active{transform:scale(.985)}
+.rlab{font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.2em;color:#cfc2ff;text-transform:uppercase}
+.rname{font-size:14px;font-weight:600;margin:3px 0 2px;line-height:1.2}
+.rmeta{font-size:11px;color:#b9c2e4}
+.rbar{position:absolute;left:0;bottom:0;height:2px;width:100%;background:rgba(255,255,255,.09)}
+.rbar i{display:block;height:100%;background:linear-gradient(90deg,#8b6bff,#2fe6c8)}
+.rgo{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
+
+/* ---------- sections ---------- */
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;margin:20px 2px 9px}
+.sec-h span:first-child{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:#aab3d6}
+.sec-h span:last-child{font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--dim2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.tile{position:relative;display:flex;flex-direction:column;gap:7px;text-align:left;border:1px solid var(--line);border-radius:19px;padding:12px 12px 11px;background:linear-gradient(155deg,rgba(26,29,48,.72),rgba(10,12,20,.7));color:inherit;font:inherit;overflow:hidden;cursor:pointer;transition:transform .16s var(--spring),border-color .3s ease}
+.tile:active{transform:scale(.965)}
+.tile:after{content:'';position:absolute;inset:0;border-radius:19px;background:radial-gradient(120% 80% at 0% 0%,var(--h),transparent 60%);opacity:.13;pointer-events:none}
+.tile .ix{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.14em;color:var(--h);opacity:.9}
+.tile .nm{font-size:12.5px;font-weight:600;line-height:1.28;letter-spacing:-.005em;min-height:32px}
+.tile .ft{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:auto}
+.tile .ct{font-family:'JetBrains Mono',monospace;font-size:9.5px;color:#98a3c8}
+.tile .bar{height:3px;border-radius:2px;background:rgba(255,255,255,.08);overflow:hidden;width:100%}
+.tile .bar i{display:block;height:100%;border-radius:2px;background:var(--h);width:0;transition:width .7s var(--spring)}
+.tile .cont{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.12em;color:#cfc2ff}
+.big{display:flex;align-items:center;gap:12px;width:100%;border:1px solid var(--line2);border-radius:20px;padding:15px;margin-top:11px;background:linear-gradient(120deg,rgba(139,107,255,.16),rgba(47,230,200,.08));color:inherit;font:inherit;text-align:left;cursor:pointer}
+.big:active{transform:scale(.985)}
+.big .t{font-size:15px;font-weight:600}
+.big .s{font-size:11px;color:var(--dim)}
+.big .go{margin-left:auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1)}
+.weak{border-color:rgba(255,140,170,.4);background:linear-gradient(120deg,rgba(255,125,156,.18),rgba(255,184,107,.08))}
+.seg{display:flex;position:relative;border:1px solid var(--line);border-radius:14px;padding:3px;background:rgba(255,255,255,.03);margin-top:11px}
+.seg button{flex:1;position:relative;z-index:1;border:0;background:transparent;color:#9aa4c6;font:inherit;font-size:12px;font-weight:500;padding:9px 0;border-radius:11px;cursor:pointer;transition:color .25s}
+.seg button.on{color:#fff}
+.seg .ind{position:absolute;top:3px;bottom:3px;width:calc(50% - 3px);border-radius:11px;background:linear-gradient(120deg,rgba(139,107,255,.4),rgba(47,230,200,.24));border:1px solid rgba(170,185,255,.25);transition:transform .3s var(--spring)}
+footer{display:flex;align-items:center;justify-content:space-between;margin:26px 2px 0;font-size:11px;color:var(--dim2)}
+footer button{border:0;background:transparent;color:#6c7590;font:inherit;font-size:11px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.warn{margin:12px 0 0;padding:11px 13px;border-radius:14px;background:rgba(255,140,170,.12);border:1px solid rgba(255,140,170,.4);color:#ffd9df;font-size:12px;line-height:1.45}
+
+/* ---------- question ---------- */
+.pbar{position:fixed;left:0;top:0;right:0;height:2px;background:rgba(255,255,255,.06);z-index:5}
+.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#8b6bff,#2fe6c8);transition:width .45s var(--spring)}
+.qtop{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.ic{flex:none;width:38px;height:38px;border-radius:13px;display:grid;place-items:center;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#dfe5ff;cursor:pointer}
+.ic:active{transform:scale(.94)}
+.qname{font-size:11.5px;line-height:1.25;color:#c6cee8;flex:1;min-width:0;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.qc{font-family:'JetBrains Mono',monospace;font-size:11px;color:#8b96ba;white-space:nowrap}
+.qc b{color:#fff;font-weight:600}
+.qwrap{position:relative}
+.ghost{position:absolute;right:-4px;top:-34px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:120px;line-height:1;letter-spacing:-.05em;color:rgba(160,175,255,.055);pointer-events:none;user-select:none}
+.qcard{position:relative;border:1px solid var(--line);border-radius:24px;padding:18px 16px 16px;background:linear-gradient(160deg,rgba(28,32,54,.82),rgba(10,12,20,.8));box-shadow:0 30px 70px -40px rgba(80,70,255,.9)}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#8b96ba;margin-bottom:10px}
+.qtext{margin:0 0 16px;font-size:17px;line-height:1.42;letter-spacing:-.011em;font-weight:500}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{position:relative;display:flex;align-items:flex-start;gap:11px;width:100%;text-align:left;border:1px solid var(--line);border-radius:16px;padding:12px 13px;background:rgba(255,255,255,.028);color:inherit;font:inherit;cursor:pointer;overflow:hidden;transition:transform .18s var(--spring),border-color .25s ease,background .25s ease;animation:rise .4s var(--spring) both;animation-delay:var(--d,0ms)}
+.opt:active{transform:scale(.985)}
+.opt .l{flex:none;width:24px;height:24px;border-radius:8px;display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-size:11px;color:#a9b4d8;border:1px solid rgba(170,185,255,.22);background:rgba(255,255,255,.03);transition:all .25s ease}
+.opt .t{font-size:13.5px;line-height:1.4;color:#e6eaff}
+.opt.sel{border-color:rgba(175,155,255,.7);background:linear-gradient(120deg,rgba(139,107,255,.3),rgba(47,230,200,.12));box-shadow:0 10px 34px -16px rgba(139,107,255,.9)}
+.opt.sel .l{background:linear-gradient(140deg,#8b6bff,#2fe6c8);color:#080a12;border-color:transparent;font-weight:600}
+.rip{position:absolute;border-radius:50%;transform:translate(-50%,-50%) scale(0);background:rgba(190,180,255,.35);pointer-events:none;animation:rip .55s ease-out forwards}
+@keyframes rip{to{transform:translate(-50%,-50%) scale(1);opacity:0}}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:6;padding:10px 17px calc(12px + var(--safe));background:linear-gradient(to top,rgba(5,6,10,.96),rgba(5,6,10,.7) 60%,transparent);transform:translateY(120%);transition:transform .4s var(--spring)}
+.dock.up{transform:none}
+.navrow{display:flex;gap:8px;max-width:540px;margin:0 auto}
+.navb{flex:1;border:1px solid var(--line);border-radius:15px;padding:14px 0;font:inherit;font-size:13.5px;font-weight:500;color:#e8ecff;background:rgba(255,255,255,.05);cursor:pointer;transition:transform .16s var(--spring),opacity .25s}
+.navb:active{transform:scale(.97)}
+.navb.ghostb{color:#a8b2d4;background:rgba(255,255,255,.02)}
+.navb.pri{background:linear-gradient(120deg,#7f5dff,#22d9c0);color:#070912;border-color:transparent;font-weight:600}
+.navb:disabled{opacity:.32}
+.hold{margin:0 0 14px;font-size:11px;color:#7f89ac;text-align:center}
+
+/* ---------- results ---------- */
+.score{display:flex;flex-direction:column;align-items:center;padding:10px 0 4px}
+.ringwrap{position:relative;width:196px;height:196px}
+.ring{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .tk{fill:none;stroke:rgba(255,255,255,.07);stroke-width:9}
+.ring .pg{fill:none;stroke:url(#rg);stroke-width:9;stroke-linecap:round;transition:stroke-dashoffset 1.1s cubic-bezier(.3,1,.3,1)}
+.sc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.pct{font-size:42px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.pct em{font-style:normal;font-size:18px;color:#98a3c8;margin-left:1px}
+.frac{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#8b96ba}
+.verdict{margin-top:12px;font-size:14px;color:#dfe5ff}
+.miss{display:flex;flex-direction:column;gap:9px}
+.mitem{border:1px solid var(--line);border-radius:17px;padding:13px;background:rgba(255,255,255,.028);animation:rise .45s var(--spring) both;animation-delay:var(--d,0ms)}
+.mq{font-size:13px;line-height:1.4;margin-bottom:9px;color:#e8ecff}
+.ans{display:flex;gap:8px;font-size:12.5px;line-height:1.35;margin-top:5px;align-items:flex-start}
+.ans i{flex:none;font-style:normal;font-size:11px;width:16px;height:16px;border-radius:5px;display:grid;place-items:center;margin-top:1px}
+.ans.good{color:#8ff0cd}.ans.good i{background:rgba(61,220,151,.16);color:#3ddc97}
+.ans.bad{color:#ffb3bf}.ans.bad i{background:rgba(255,107,125,.16);color:#ff6b7d}
+.again{display:flex;gap:8px;margin-top:14px}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:9;overflow:hidden}
+.confetti b{position:absolute;top:-12px;border-radius:2px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(520deg);opacity:.1}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.001s!important;animation-delay:0s!important;transition-duration:.001s!important}}
+
+/* ---------- limb cards ---------- */
+.grid.one{grid-template-columns:1fr}
+.limb{position:relative;display:flex;flex-direction:column;gap:5px;width:100%;text-align:left;border:1px solid var(--line);border-radius:23px;padding:15px 16px 13px;background:linear-gradient(155deg,rgba(28,32,52,.8),rgba(9,11,19,.74));color:inherit;font:inherit;overflow:hidden;cursor:pointer;transition:transform .18s var(--spring),border-color .35s ease}
+.limb:active{transform:scale(.975)}
+.limb:before{content:'';position:absolute;inset:0;background:radial-gradient(115% 100% at 100% 0%,var(--h),transparent 62%);opacity:.16;pointer-events:none}
+.limb .bone{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:92px;height:92px;color:var(--h);opacity:.4;pointer-events:none}
+.limb .lx{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--h)}
+.limb .ln{font-family:'Instrument Serif',Georgia,serif;font-size:29px;line-height:1.05;letter-spacing:-.01em;margin:1px 0 2px}
+.limb .lbar{height:3px;border-radius:2px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:7px;width:calc(100% - 100px)}
+.limb .lbar i{display:block;height:100%;border-radius:2px;background:var(--h);width:0;transition:width .75s var(--spring)}
+.limb .lft{display:flex;justify-content:space-between;gap:8px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.04em;color:#98a3c8;width:calc(100% - 100px)}
+.limb .cont{color:#e6dcff;text-transform:uppercase}
+
+/* ---------- tint blob ---------- */
+.b4{width:56vw;height:56vw;right:-16vw;bottom:-10vh;background:radial-gradient(circle at 50% 50%,var(--tint,#8b6bff),transparent 68%);opacity:0;transition:opacity 1s ease;animation:dr2 32s ease-in-out infinite}
+.bg.tinted .b4{opacity:.26}
+
+h1{font-size:clamp(33px,9.4vw,46px);letter-spacing:-.015em}
+.dial{width:186px}
+.dnum{font-size:42px}
+.dsub{font-size:9px}
+
+/* ---------- results extras ---------- */
+.brk{display:flex;flex-direction:column;gap:9px;margin:16px 2px 4px}
+.brkrow{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:10px}
+.bname{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+.bval{font-family:'JetBrains Mono',monospace;font-size:10px;color:#98a3c8}
+.bval b{color:#fff;font-size:12.5px}
+.bmini{height:3px;border-radius:2px;background:rgba(255,255,255,.08);overflow:hidden}
+.bmini i{display:block;height:100%;border-radius:2px;width:0;transition:width .8s var(--spring)}
+.sheetwrap{margin:14px 0 2px}
+.sheet{display:flex;flex-wrap:wrap;gap:5px}
+.dot{width:15px;height:15px;border-radius:5px;background:rgba(255,255,255,.07);cursor:pointer;transition:transform .15s var(--spring)}
+.dot:active{transform:scale(.85)}
+.dot.ok{background:rgba(61,220,151,.55)}
+.dot.bad{background:rgba(255,107,125,.62)}
+.dot.sk{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16)}
+.mqn{display:inline-block;min-width:19px;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:#7f89ac;margin-right:5px}
+.ans.skip{color:#98a3c8}.ans.skip i{background:rgba(255,255,255,.08);color:#98a3c8}
+.why{margin-top:9px;padding:9px 11px;border-radius:12px;background:rgba(255,255,255,.035);border:1px solid rgba(160,175,255,.1);font-size:12px;line-height:1.45;color:#b9c3e4}
+.mitem.flash{animation:flash 1.15s ease}
+@keyframes flash{0%,100%{box-shadow:0 0 0 0 rgba(139,107,255,0)}28%{box-shadow:0 0 0 2px rgba(139,107,255,.75)}}
+</style>
+</head><body>
+<div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i><div class="grain"></div></div>
+<div class="wrap" id="wrap"><div id="app"></div></div>
+<script>
+const SECTIONS=[{"id":"upper","name":"Upper limb","n":25,"hue":"#8b6bff"},{"id":"lower","name":"Lower limb","n":10,"hue":"#2fe6c8"}];
+const Q=[{"r":"upper","q":"A 46-year-old woman develops prominence of the medial border of her right scapula when pushing against a wall after mastectomy. Which nerve is most likely injured?","o":["Long thoracic nerve","Lateral pectoral nerve","Thoracodorsal nerve","Dorsal scapular nerve"],"a":0,"e":"Long thoracic nerve injury paralyzes serratus anterior, producing medial scapular winging."},{"r":"upper","q":"A surgeon traces a superficial vein in the deltopectoral groove to its termination in the axillary vein. Which fascia must this vein pierce?","o":["Axillary fascia","Deep fascia over serratus anterior","Clavipectoral fascia","Superficial fascia of the arm"],"a":2,"e":"The cephalic vein pierces clavipectoral fascia before entering the axillary vein."},{"r":"upper","q":"A 32-year-old man can abduct his arm to 90°, but further elevation is markedly impaired. Deltoid power and shoulder shrug are preserved, and the scapula wings on wall pushing. Which lost action best explains the limitation?","o":["Upward rotation of the scapula by serratus anterior","Abduction of the humerus by middle deltoid","Retraction of the scapula by rhomboids","Initiation of abduction by supraspinatus"],"a":0,"e":"Overhead elevation requires upward scapular rotation. Winging with preserved deltoid and trapezius function points to serratus anterior dysfunction."},{"r":"upper","q":"A surgical incision exposes the posterior axillary fold in a 37-year-old patient. Which pair of muscles forms this fold?","o":["Teres minor and supraspinatus","Latissimus dorsi and teres major","Pectoralis major and pectoralis minor","Biceps brachii and coracobrachialis"],"a":1,"e":"The posterior axillary fold is formed by latissimus dorsi and teres major."},{"r":"upper","q":"An angiogram identifies an arterial segment lying directly deep to pectoralis minor. Which pair of branches normally arises from this segment?","o":["Subscapular and posterior circumflex humeral arteries","Superior thoracic and lateral thoracic arteries","Anterior and posterior circumflex humeral arteries","Thoracoacromial and lateral thoracic arteries"],"a":3,"e":"Pectoralis minor overlies the second part of the axillary artery, which gives these two branches."},{"r":"upper","q":"During axillary lymph node dissection, a surgeon identifies nodes within the axillary fat at the base of the axilla. Which group is being examined?","o":["Apical axillary nodes","Subscapular axillary nodes","Pectoral axillary nodes","Central axillary nodes"],"a":3,"e":"The central group lies in the axillary fat at the base of the axilla."},{"r":"upper","q":"A 41-year-old patient has a penetrating axillary wound with selective damage to the posterior cord of the brachial plexus. Which two major terminal nerves are most likely affected together?","o":["Axillary and radial nerves","Musculocutaneous and ulnar nerves","Musculocutaneous and median nerves","Median and ulnar nerves"],"a":0,"e":"The axillary and radial nerves are branches of the posterior cord."},{"r":"upper","q":"Angiography in a 53-year-old patient shows an occlusion just below the lower margin of pectoralis minor. The lateral thoracic artery is patent, but antegrade flow into the subscapular and both circumflex humeral arteries is interrupted. Which arterial segment is occluded?","o":["Brachial artery immediately distal to teres major","Third part of the axillary artery","Second part of the axillary artery","First part of the axillary artery"],"a":1,"e":"The lesion lies below pectoralis minor, in the third part. The second-part lateral thoracic branch is spared; all three third-part branches are downstream."},{"r":"upper","q":"A 46-year-old patient has a tear involving both infraspinatus and teres minor tendons. Which combined functional change is expected?","o":["Weak initial abduction and reduced superior cuff support","Weak flexion and reduced inferior cuff support","Weak lateral rotation and reduced posterior cuff support","Weak medial rotation and reduced anterior cuff support"],"a":2,"e":"Both muscles laterally rotate the humerus and reinforce the posterior shoulder capsule."},{"r":"upper","q":"A 23-year-old man falls on his shoulder and fractures the surgical neck of the humerus. He has a flattened shoulder contour and numbness over the lower deltoid. Which nerve has been injured?","o":["Radial nerve","Axillary nerve","Suprascapular nerve","Upper subscapular nerve"],"a":1,"e":"The axillary nerve winds around the surgical neck and supplies deltoid, teres minor, and skin over the lower deltoid."},{"r":"upper","q":"A 58-year-old patient cannot initiate abduction normally but can continue the movement when the examiner places the arm at 20° of abduction. Which tendon is most likely torn?","o":["Teres major tendon","Supraspinatus tendon","Subscapularis tendon","Deltoid tendon"],"a":1,"e":"Supraspinatus initiates abduction (classically 0–15°); functioning deltoid can then continue it."},{"r":"upper","q":"After posterior shoulder trauma, a patient develops deltoid and teres minor weakness. Imaging also reveals injury to the posterior circumflex humeral vessels. Which anatomical space localizes both injuries?","o":["Deltopectoral groove","Lower triangular space","Quadrangular space","Upper triangular space"],"a":2,"e":"The quadrangular space transmits the axillary nerve and posterior circumflex humeral vessels."},{"r":"upper","q":"A 30-year-old man has a stab wound between biceps brachii and brachialis. He develops weak elbow flexion and supination with sensory loss over the lateral forearm. Which nerve is injured?","o":["Musculocutaneous nerve","Radial nerve","Ulnar nerve","Median nerve"],"a":0,"e":"The musculocutaneous nerve runs between biceps and brachialis and continues as the lateral cutaneous nerve of the forearm."},{"r":"upper","q":"While exploring the middle of the arm at the insertion of coracobrachialis, a surgeon identifies a nerve crossing anterior to the brachial artery from lateral to medial. Which nerve is it?","o":["Musculocutaneous nerve","Radial nerve","Ulnar nerve","Median nerve"],"a":3,"e":"At mid-arm, the median nerve crosses the brachial artery anteriorly from lateral to medial."},{"r":"upper","q":"Following venipuncture in the median cubital vein, a deep puncture passes through the bicipital aponeurosis immediately medial to the biceps tendon. Brisk pulsatile bleeding occurs. Which deep structure is most likely punctured?","o":["Biceps tendon","Radial nerve","Brachial artery","Median nerve"],"a":2,"e":"The brachial artery is immediately medial to the biceps tendon and deep to the bicipital aponeurosis; pulsatile bleeding supports arterial injury."},{"r":"upper","q":"A 38-year-old man experiences sudden pain in the anterior aspect of his arm while attempting to catch a falling box. Examination reveals bruising near the elbow and marked weakness of resisted forearm supination with the elbow flexed. Imaging reveals tendon avulsion from the radial tuberosity. Which muscle is most likely injured?","o":["Brachialis","Biceps brachii","Coracobrachialis","Brachioradialis"],"a":1,"e":""},{"r":"upper","q":"During fixation of a humeral shaft fracture, a surgeon identifies the radial nerve in the spiral groove. Which artery accompanies it at this location?","o":["Brachial artery","Superior ulnar collateral artery","Profunda brachii artery","Posterior circumflex humeral artery"],"a":2,"e":"The radial nerve and profunda brachii vessels traverse the lower triangular space and spiral groove together."},{"r":"upper","q":"A patient develops wrist drop after radial nerve injury. Which muscular imbalance explains this deformity?","o":["Unopposed supinators acting after loss of pronation","Unopposed wrist flexors acting after loss of wrist extension","Unopposed wrist extensors acting after loss of wrist flexion","Unopposed finger abductors acting after loss of finger adduction"],"a":1,"e":"Loss of radial-innervated wrist extensors permits the functioning wrist flexors to pull the wrist into flexion."},{"r":"upper","q":"A 55-year-old man using poorly fitted axillary crutches develops loss of elbow extension, wrist and finger extension, and sensation over the posterior arm. Where is the radial nerve lesion most likely located?","o":["Axilla","Deep branch in the supinator","Distal spiral groove","Superficial branch near the wrist"],"a":0,"e":"A proximal axillary lesion affects triceps, forearm extensors, and the proximal cutaneous branches."},{"r":"upper","q":"A 26-year-old man develops inability to extend the fingers and thumb after an injury near the supinator. Wrist extension is partly preserved and cutaneous sensation is intact. Which nerve branch is damaged?","o":["Deep branch of radial nerve","Posterior cutaneous nerve of the forearm","Lower lateral cutaneous nerve of the arm","Superficial branch of radial nerve"],"a":0,"e":"The deep radial branch enters supinator and supplies the posterior forearm extensors; extensor carpi radialis longus is supplied proximal to it, and the deep branch has no cutaneous distribution."},{"r":"upper","q":"After a mid-shaft humeral fracture, a patient has wrist drop and weak finger extension, but elbow extension and posterior arm and forearm sensation are preserved. Sensation in the dorsal first web space is reduced. Which lesion level fits the complete pattern best?","o":["Axilla proximal to triceps branches","Distal spiral groove before radial nerve division","Superficial radial branch at the wrist","Deep radial branch after entering supinator"],"a":1,"e":"A distal groove lesion may spare proximal triceps and cutaneous branches while affecting distal extensor and superficial radial sensory fibers."},{"r":"upper","q":"During shoulder arthroscopy, the surgeon inspects the tendon of the long head of biceps at the glenohumeral joint. Which relationship to the capsule and synovial cavity is normal?","o":["Extracapsular and extrasynovial","Intracapsular and intrasynovial","Extracapsular and intrasynovial","Intracapsular and extrasynovial"],"a":3,"e":"The long head of biceps is enclosed by the capsule but excluded from the synovial cavity by a synovial covering."},{"r":"upper","q":"A 19-year-old throwing athlete develops medial elbow instability under valgus stress. Which structure is most likely injured?","o":["Annular ligament","Interosseous membrane of the forearm","Radial collateral ligament","Ulnar collateral ligament"],"a":3,"e":"The ulnar collateral ligament reinforces the medial elbow and resists valgus stress."},{"r":"upper","q":"A 3-year-old child refuses to use her arm after being pulled by the hand. Examination suggests subluxation of the radial head from its supporting ligament. Which structure is involved?","o":["Interosseous membrane of the forearm","Ulnar collateral ligament of the elbow","Annular ligament","Radial collateral ligament of the elbow"],"a":2,"e":"The annular ligament encircles the radial head and holds it against the ulna."},{"r":"upper","q":"A 35-year-old patient with a distal forearm injury has restricted pronation and supination but preserved wrist flexion and extension. A trainee proposes that the distal radioulnar and radiocarpal joints are a single articulation. Which assessment is anatomically correct?","o":["They form one joint; the distal radioulnar and radiocarpal cavities normally communicate.","They are separate joints; an articular disc separates the distal radioulnar joint from the wrist.","They are separate joints; the ulnar head directly articulates with the scaphoid at the wrist.","They are separate joints; the interosseous membrane separates the distal radioulnar joint from the wrist."],"a":1,"e":"the wrist. (Evaluating) The distal radioulnar joint is a pivot joint separated from the radiocarpal joint by an articular disc; the wrist is ellipsoid."},{"r":"lower","q":"A 24-year-old patient has recurrent lateral displacement of the patella during knee extension. Which muscle normally counteracts this lateral tendency?","o":["Vastus lateralis","Rectus femoris","Vastus medialis","Vastus intermedius"],"a":2,"e":"The lower fibers of vastus medialis exert a medial pull and help stabilize the patella."},{"r":"lower","q":"A 48-year-old man develops marked thigh adduction weakness after surgery along the medial pelvic wall. Knee extension is preserved. Which nerve is most likely injured?","o":["Femoral nerve","Obturator nerve","Superior gluteal nerve","Common fibular nerve"],"a":1,"e":"Most medial compartment adductors receive obturator innervation; quadriceps retains femoral innervation."},{"r":"lower","q":"A surgeon traces the femoral artery through the adductor canal before it reaches the popliteal fossa. Which muscle forms the anterolateral wall of the canal?","o":["Adductor longus","Adductor magnus","Vastus medialis","Sartorius"],"a":2,"e":"Vastus medialis forms the anterolateral wall; sartorius forms the roof and the adductors form the posterior wall."},{"r":"lower","q":"After a proximal sciatic nerve injury, electromyography in a 25-year-old man shows denervation of semitendinosus, semimembranosus and the long head of biceps femoris. The short head of biceps femoris is spared. Which nerve division is selectively affected?","o":["Common fibular division of the sciatic nerve","Anterior division of the obturator nerve","Posterior division of the obturator nerve","Tibial division of the sciatic nerve"],"a":3,"e":"The denervated muscles receive the tibial division of the sciatic nerve. The short head receives the common fibular (peroneal) division and is therefore spared."},{"r":"lower","q":"A 42-year-old patient has an isolated lesion of the inferior gluteal nerve after pelvic surgery. Which muscle is directly denervated?","o":["Gluteus minimus","Tensor fasciae latae","Gluteus maximus","Gluteus medius"],"a":2,"e":"Gluteus maximus is supplied by the inferior gluteal nerve; the other listed muscles receive the superior gluteal nerve."},{"r":"lower","q":"A 50-year-old patient has selective paralysis of gluteus maximus. Which everyday activity is particularly difficult because it requires powerful hip extension?","o":["Standing on one leg without pelvic tilt","Rising from a low chair","Adducting the thigh against resistance","Extending the knee while seated"],"a":1,"e":"Gluteus maximus is a powerful antigravity hip extensor used in rising, running and stair climbing."},{"r":"lower","q":"A deep gluteal mass is located immediately superior to piriformis within the greater sciatic foramen. Which neurovascular bundle is most at risk?","o":["Sciatic nerve and inferior gluteal vessels","Inferior gluteal nerve and vessels","Internal pudendal vessels and pudendal nerve","Superior gluteal nerve and vessels"],"a":3,"e":"Only the superior gluteal nerve and vessels pass above piriformis through the greater sciatic foramen."},{"r":"lower","q":"After right hip surgery, a patient stands on the right leg and the left side of the pelvis drops. Hip extension against resistance is preserved. Which lesion best explains this pattern?","o":["Right superior gluteal nerve","Left inferior gluteal nerve","Left superior gluteal nerve","Right inferior gluteal nerve"],"a":0,"e":"A contralateral pelvic drop during single-leg stance indicates weakness of the stance-side abductors, supplied by the superior gluteal nerve; preserved extension favors intact gluteus maximus."},{"r":"lower","q":"During exploration of a posterior knee wound, a surgeon identifies a tendon forming the superolateral boundary of the popliteal fossa. Which muscle forms this boundary?","o":["Lateral head of gastrocnemius","Semitendinosus","Semimembranosus","Biceps femoris"],"a":3,"e":"Biceps femoris forms the superolateral boundary; the medial hamstrings form the superomedial boundary."},{"r":"lower","q":"An ultrasound examination at the midpoint of the popliteal fossa identifies three major neurovascular structures. Which sequence correctly describes their arrangement from superficial to deep?","o":["Popliteal artery, popliteal vein, tibial nerve","Tibial nerve, popliteal vein, popliteal artery","Popliteal vein, tibial nerve, popliteal artery","Tibial nerve, popliteal artery, popliteal vein"],"a":1,"e":"At the midpoint the tibial nerve is most superficial, the vein lies between them, and the artery is deepest."}];
+const L='ABCD';
+const app=document.getElementById('app');
+const hap=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const SEC=id=>SECTIONS.find(s=>s.id===id)||{name:'',hue:'#8b93ff',n:0};
+const rm=()=>window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const I={
+back:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg>',
+arrow:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 12h13M13 6l6 6-6 6"/></svg>'
+};
+
+/* ---------- store ---------- */
+const KEY='samaa.msk.v1';
+const SIG=Q.length+'|'+Q.map(q=>q.r).join(',');
+function blank(){return{sig:SIG,v:1,session:null,ans:{},sec:{},weak:{},days:{},order:'orig',runs:0,last:null}}
+let db=blank();
+try{const raw=JSON.parse(localStorage.getItem(KEY)||'null');if(raw&&raw.sig===SIG)db=Object.assign(blank(),raw)}catch(e){}
+let canStore=true;
+try{localStorage.setItem(KEY+'.t','1');localStorage.removeItem(KEY+'.t')}catch(e){canStore=false}
+function save(){if(!canStore)return;try{db.at=Date.now();localStorage.setItem(KEY,JSON.stringify(db))}catch(e){}}
+function stats(id){
+  const s=SEC(id),p=db.sec[id]||{d:{},c:{}};
+  const seen=Object.keys(p.d||{}).length,right=Object.keys(p.c||{}).length;
+  const total=id==='all'?Q.length:(s.n||0);
+  return {seen,right,total,pct:total?Math.min(1,right/total):0,best:(p.best===undefined?null:p.best)};
+}
+function overall(){
+  let seen=0,right=0;
+  for(const k in db.sec){const p=db.sec[k]||{};seen+=Object.keys(p.d||{}).length;right+=Object.keys(p.c||{}).length}
+  return {seen,right,total:Q.length,pct:Math.min(1,right/Q.length)};
+}
+function weakList(){return Object.keys(db.weak).map(Number).filter(i=>Q[i]&&db.weak[i].n>0).sort((a,b)=>db.weak[b].n-db.weak[a].n)}
+function dkey(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function streak(){let n=0;const d=new Date();for(let i=0;i<400;i++){const e=db.days[dkey(d)];if(e&&e.a>0)n++;else if(i>0)break;d.setDate(d.getDate()-1)}return n}
+
+/* ---------- state ---------- */
+let set=[],idx=0,ans=[],cur={id:'all',o:'orig',order:[]};
+let vtBusy=false;
+function go(fn){
+  if(document.startViewTransition&&!rm()&&!vtBusy){vtBusy=true;try{const t=document.startViewTransition(()=>{fn();});t.finished.then(()=>{vtBusy=false},()=>{vtBusy=false});return}catch(e){vtBusy=false}}
+  fn();
+}
+const byS=id=>Q.map((q,i)=>i).filter(i=>Q[i].r===id);
+function secName(id){return id==='all'?'All '+Q.length+' questions':(id==='weak'?'Missed questions':SEC(id).name)}
+function tint(hue){
+  const b=document.querySelector('.bg');
+  if(!b)return;
+  b.style.setProperty('--tint',hue);
+  b.classList.add('tinted');
+}
+
+/* ---------- hero dial ---------- */
+function dial(){
+  const U=overall(),C=2*Math.PI*124,off=C*(1-U.pct);
+  const dots=SECTIONS.map((s,i)=>{
+    const st=stats(s.id),a=-Math.PI/2+i*Math.PI*2/SECTIONS.length;
+    const x=150+100*Math.cos(a),y=150+100*Math.sin(a);
+    const on=st.pct>0;
+    return `<circle class="dnode" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${on?(3.6+3.2*st.pct).toFixed(1):2.6}" fill="${on?s.hue:'rgba(255,255,255,.22)'}" opacity="${on?.95:.5}"/>`;
+  }).join('');
+  const st=streak();
+  return `<div class="hero rise" style="--d:60ms">
+  <div class="heroin">
+   <svg class="dial" viewBox="0 0 300 300" role="img" aria-label="Overall progress">
+    <defs><linearGradient id="dg" x1="0" y1="0" x2="1" y2="1">
+     <stop offset="0" stop-color="#8b6bff"/><stop offset=".55" stop-color="#38d6f5"/><stop offset="1" stop-color="#2fe6c8"/>
+    </linearGradient></defs>
+    <circle class="dring" cx="150" cy="150" r="124" stroke="rgba(255,255,255,.07)" stroke-width="6"/>
+    <circle class="dring" cx="150" cy="150" r="124" stroke="url(#dg)" stroke-width="6" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}" transform="rotate(-90 150 150)"/>
+    ${dots}
+    <text class="dnum" x="150" y="156" text-anchor="middle">${U.right}</text>
+    <text class="dsub" x="150" y="176" text-anchor="middle">OF ${U.total}</text>
+   </svg>
+   <div class="hstats">
+    <div class="hs"><b>${U.seen}</b><span>answered</span></div>
+    <div class="hs"><b>${U.total-U.right}</b><span>left to master</span></div>
+    <div class="hs"><b>${st||0}</b><span>day streak</span></div>
+   </div>
+  </div>
+  <div class="heroleg"><span>upper <b>${SECTIONS.filter(s=>s.id==='upper').reduce((n,s)=>n+s.n,0)}</b></span><span>·</span><span>lower <b>${SECTIONS.filter(s=>s.id==='lower').reduce((n,s)=>n+s.n,0)}</b></span></div>
+ </div>`;
+}
+
+/* ---------- home ---------- */
+function bone(limb){
+  if(limb==='upper')return `<svg class="bone" viewBox="0 0 90 90" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="24" cy="20" r="5.5"/><circle cx="46" cy="46" r="4.2"/><circle cx="70" cy="72" r="4.8"/><path d="M26.5 24.5 44 42.5M49 49 67.5 68"/><path d="M22 26c-6 4-9 10-8 16" opacity=".55"/></g></svg>`;
+  return `<svg class="bone" viewBox="0 0 90 90" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="28" cy="16" r="6"/><circle cx="44" cy="48" r="4.6"/><circle cx="58" cy="76" r="5.2"/><path d="M31 21 41.5 43.5M47 52 56 71"/><path d="M24 22c-5 6-6 13-4 19" opacity=".55"/></g></svg>`;
+}
+function menu(){
+  const U=overall(),s=db.session,st=streak(),weak=weakList();
+  let resume='';
+  if(s&&s.order&&s.order.length){
+    const done=Object.keys(s.picks||{}).length,total=s.order.length;
+    resume=`<button class="resume rise" id="res" style="--d:20ms">
+      <div style="flex:1;min-width:0">
+        <div class="rlab">Pick up where you left off</div>
+        <div class="rname">${esc(secName(s.id))}</div>
+        <div class="rmeta">${done} of ${total} answered · question ${Math.min(s.idx+1,total)}</div>
+      </div><span class="rgo">${I.arrow}</span>
+      <span class="rbar"><i style="width:${(done/total*100).toFixed(1)}%"></i></span>
+    </button>`;
+  }
+  const card=(sec,i)=>{
+    const st2=stats(sec.id),live=s&&s.id===sec.id;
+    return `<button class="limb rise" style="--h:${sec.hue};--d:${130+i*55}ms" data-s="${sec.id}">
+      ${bone(sec.id)}
+      <span class="lx">${sec.n} questions${live?' · <span class="cont">continue</span>':''}</span>
+      <span class="ln">${sec.name}</span>
+      <span class="lbar"><i style="width:${(st2.pct*100).toFixed(1)}%"></i></span>
+      <span class="lft"><span>${st2.seen?st2.seen+'/'+st2.total+' answered':'not started'}</span><span>${st2.best!==null&&st2.best!==undefined?'best '+st2.best+'%':''}</span></span>
+    </button>`;
+  };
+  app.innerHTML=`
+   <div class="topbar rise"><span class="kicker">MSK · Revision 2026</span><span class="chip">${Q.length} Q · 2 sections</span></div>
+   <h1 class="rise" style="--d:20ms">PROF <em>DR SAMAA</em></h1>
+   <p class="sub rise" style="--d:40ms">Upper and lower limb, split exactly as the file does. Answers stay hidden until you finish a run.</p>
+   ${canStore?'':'<div class="warn">This browser is not saving progress (private or in-app tab). Open the link in a normal tab to keep it.</div>'}
+   ${resume}
+   ${dial()}
+   <div class="sec-h"><span>Sections</span><span>${Q.length} questions</span></div>
+   <div class="grid one">${SECTIONS.map(card).join('')}</div>
+   ${weak.length?`<button class="big weak rise" id="weak" style="--d:40ms"><span><span class="t">Review ${weak.length} missed question${weak.length>1?'s':''}</span><br><span class="s">the ones you got wrong before</span></span><span class="go">${I.arrow}</span></button>`:''}
+   <button class="big rise" id="all" style="--d:80ms"><span><span class="t">All ${Q.length} questions</span><br><span class="s">one full run, upper then lower</span></span><span class="go">${I.arrow}</span></button>
+   <div class="seg" id="seg"><span class="ind" style="transform:translateX(${db.order==='rand'?'calc(100% + 6px)':'0'})"></span>
+    <button data-o="orig" class="${db.order!=='rand'?'on':''}">Original order</button>
+    <button data-o="rand" class="${db.order==='rand'?'on':''}">Shuffle</button>
+   </div>
+   <footer><span>by Yahia${st>1?' · '+st+'-day streak':''}</span><button id="reset">reset progress</button></footer>`;
+  tint('#8b6bff');
+  app.querySelectorAll('.limb[data-s]').forEach(el=>el.onclick=()=>{hap(8);start(el.dataset.s,db.order||'orig')});
+  document.getElementById('all').onclick=()=>{hap(10);start('all',db.order||'orig')};
+  const wk=document.getElementById('weak');if(wk)wk.onclick=()=>{hap(8);startWeak()};
+  const rs=document.getElementById('res');if(rs)rs.onclick=()=>{hap(8);resumeSession()};
+  const seg=document.getElementById('seg');
+  seg.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+    db.order=b.dataset.o;hap(6);save();
+    seg.querySelector('.ind').style.transform=db.order==='rand'?'translateX(calc(100% + 6px))':'translateX(0)';
+    seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  });
+  document.getElementById('reset').onclick=()=>{if(confirm('Clear all saved progress on this device?')){db=blank();save();go(menu)}};
+  window.scrollTo({top:0});
+}
+
+/* ---------- session ---------- */
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}}
+function persist(){
+  db.session={id:cur.id,o:cur.o,order:cur.order,idx,picks:ans.reduce((m,v,i)=>{if(v!==undefined)m[i]=v;return m},{})};
+  save();
+}
+function start(id,o){
+  let order=id==='all'?Q.map((q,i)=>i):byS(id);
+  if(!order.length)return;
+  if(o==='rand')shuffle(order);
+  const prev=db.session;
+  const same=!!(prev&&prev.id===id&&prev.o===o&&Array.isArray(prev.order)&&prev.order.length===order.length&&prev.order.every((v,i)=>v===order[i]));
+  cur={id,o,order};
+  set=order.map(i=>Q[i]);
+  idx=0;
+  ans=order.map(qi=>db.ans[qi]!==undefined?db.ans[qi]:undefined);
+  if(same)idx=Math.min(prev.idx||0,set.length-1);
+  persist();
+  go(render);window.scrollTo({top:0});
+}
+function startWeak(){
+  const order=weakList();if(!order.length)return;
+  cur={id:'weak',o:'orig',order};
+  set=order.map(i=>Q[i]);idx=0;ans=order.map(()=>undefined);
+  persist();go(render);window.scrollTo({top:0});
+}
+function resumeSession(){
+  const s=db.session;if(!s)return menu();
+  cur={id:s.id,o:s.o,order:s.order};
+  set=s.order.map(i=>Q[i]);
+  ans=s.order.map((_,i)=>s.picks&&s.picks[i]!==undefined?s.picks[i]:undefined);
+  idx=Math.min(s.idx||0,set.length-1);
+  go(render);window.scrollTo({top:0});
+}
+function centerCard(){
+  const w=document.querySelector('.qwrap'),c=document.querySelector('.qcard');
+  if(!w||!c)return;
+  const avail=window.innerHeight-190;
+  const pad=Math.max(6,Math.min(70,(avail-c.offsetHeight)/2));
+  w.style.paddingTop=Math.round(pad)+'px';
+}
+function render(){
+  const q=set[idx];
+  const opts=q.o.map((o,j)=>
+    `<button class="opt" data-j="${j}" style="--d:${60+j*45}ms"><span class="l">${L[j]}</span><span class="t">${esc(o)}</span></button>`
+  ).join('');
+  const tag=cur.id==='all'?` · ${SEC(q.r).name}`:'';
+  app.innerHTML=`
+   <div class="pbar"><i id="pf" style="width:${(idx/set.length*100).toFixed(2)}%"></i></div>
+   <div class="qtop">
+    <button class="ic" id="bk" aria-label="Back">${I.back}</button>
+    <div class="qname">${esc(secName(cur.id))}</div>
+    <div class="qc"><b>${idx+1}</b>/${set.length}</div>
+   </div>
+   <div class="qwrap"><div class="qcard" id="qc">
+    <div class="ghost">${idx+1}</div>
+    <div class="eyebrow">Question ${idx+1}${tag}${cur.id==='weak'?' · missed before':''}</div>
+    <p class="qtext">${esc(q.q)}</p>
+    <div class="opts">${opts}</div>
+   </div></div>
+   <p class="hold">Swipe the card or use the buttons · answers show at the end</p>
+   <div class="dock" id="dock"><div class="navrow">
+    <button class="navb ghostb" id="pv"${idx===0?' disabled':''}>Previous</button>
+    <button class="navb ghostb" id="sk">Skip</button>
+    <button class="navb pri" id="nx" style="${ans[idx]===undefined?'opacity:.45':''}">${idx===set.length-1?'See score':'Next'}</button>
+   </div></div>`;
+  tint(q.r==='upper'?'#8b6bff':'#2fe6c8');
+  document.getElementById('bk').onclick=()=>{hap(6);persist();go(menu)};
+  document.getElementById('nx').onclick=next;
+  document.getElementById('pv').onclick=()=>{if(idx>0){hap(6);idx--;persist();go(render);window.scrollTo({top:0})}};
+  document.getElementById('sk').onclick=()=>{hap(6);persist();if(idx===set.length-1){results()}else{idx++;persist();go(render);window.scrollTo({top:0})}};
+  app.querySelectorAll('.opt').forEach(el=>el.onclick=e=>{
+    const r=el.getBoundingClientRect(),rip=document.createElement('span');
+    rip.className='rip';const d=Math.max(r.width,r.height)*1.1;
+    rip.style.cssText=`left:${e.clientX-r.left}px;top:${e.clientY-r.top}px;width:${d}px;height:${d}px`;
+    el.appendChild(rip);setTimeout(()=>rip.remove(),560);
+    pick(+el.dataset.j);
+  });
+  centerCard();
+  if(ans[idx]!==undefined)mark(ans[idx],true);
+  const d=document.getElementById('dock');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>d.classList.add('up')));setTimeout(()=>d.classList.add('up'),40);
+  const w=document.querySelector('.qwrap');
+  let sx=0,sy=0;
+  w.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+  w.addEventListener('touchend',e=>{
+    const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;
+    if(Math.abs(dx)<64||Math.abs(dy)>52)return;
+    if(dx<0){if(ans[idx]!==undefined)next();else{persist();if(idx===set.length-1)results();else{idx++;persist();go(render);window.scrollTo({top:0})}}}
+    else if(idx>0){hap(6);idx--;persist();go(render);window.scrollTo({top:0})}
+  },{passive:true});
+}
+function pick(j){
+  hap(8);
+  ans[idx]=j;
+  if(cur&&cur.order&&cur.order[idx]!==undefined)db.ans[cur.order[idx]]=j;
+  persist();
+  mark(j);
+}
+function mark(j,silent){
+  app.querySelectorAll('.opt').forEach((el,k)=>el.classList.toggle('sel',k===j));
+  const nx=document.getElementById('nx');
+  if(nx){nx.textContent=idx===set.length-1?'See score':'Next';nx.style.opacity=''}
+  if(!silent)hap(0);
+}
+function next(){
+  if(ans[idx]===undefined)return;
+  hap(7);
+  const pf=document.getElementById('pf');
+  if(pf)pf.style.width=(((idx+1)/set.length)*100).toFixed(2)+'%';
+  if(idx===set.length-1){results();return}
+  idx++;persist();go(render);window.scrollTo({top:0});
+}
+
+/* ---------- results ---------- */
+function commit(right){
+  const answered=ans.filter(v=>v!==undefined).length;
+  cur.order.forEach((qi,i)=>{
+    const r=Q[qi].r,p=db.sec[r]||(db.sec[r]={d:{},c:{},best:null,runs:0});
+    if(ans[i]!==undefined)p.d[qi]=1;
+    if(ans[i]===Q[qi].a){p.c[qi]=1;if(db.weak[qi]){db.weak[qi].n=Math.max(0,db.weak[qi].n-1);if(!db.weak[qi].n)delete db.weak[qi]}}
+    else{db.weak[qi]=db.weak[qi]||{n:0};db.weak[qi].n=Math.min(5,db.weak[qi].n+1)}
+  });
+  const pct=Math.round(right/set.length*100);
+  const key=cur.id==='weak'?'weak':cur.id;
+  const p=db.sec[key]||(db.sec[key]={d:{},c:{},best:null,runs:0});
+  p.best=p.best===null||p.best===undefined?pct:Math.max(p.best,pct);p.runs=(p.runs||0)+1;
+  const t=dkey(new Date()),e=db.days[t]||{a:0,c:0};e.a+=answered;e.c+=right;db.days[t]=e;
+  db.runs=(db.runs||0)+1;db.last={id:cur.id,pct,right,total:set.length,at:Date.now()};
+  cur.order.forEach(qi=>{delete db.ans[qi]});
+  db.session=null;save();
+}
+function confetti(){
+  if(rm())return;
+  const box=document.createElement('div');box.className='confetti';
+  const cols=['#8b6bff','#38d6f5','#2fe6c8','#ffd166','#ff7d9c'];
+  for(let i=0;i<44;i++){
+    const b=document.createElement('b');
+    b.style.left=(Math.random()*100)+'vw';b.style.background=cols[i%cols.length];
+    b.style.animationDuration=(1.6+Math.random()*1.5).toFixed(2)+'s';
+    b.style.animationDelay=(Math.random()*.5).toFixed(2)+'s';
+    b.style.width=(4+Math.random()*5).toFixed(1)+'px';b.style.height=(7+Math.random()*8).toFixed(1)+'px';
+    b.style.opacity=(.5+Math.random()*.5).toFixed(2);
+    box.appendChild(b);
+  }
+  document.body.appendChild(box);setTimeout(()=>box.remove(),3800);
+}
+function results(){
+  const right=set.filter((q,i)=>ans[i]===q.a).length;
+  const pct=Math.round(right/set.length*100),C=2*Math.PI*66,off=(C*(1-pct/100)).toFixed(1);
+  const wrong=set.map((q,i)=>({q,i})).filter(x=>ans[x.i]!==x.q.a);
+  const brk=SECTIONS.map(s=>{
+    const items=set.map((q,i)=>({q,i})).filter(x=>x.q.r===s.id);
+    if(!items.length)return '';
+    const ok=items.filter(x=>ans[x.i]===x.q.a).length;
+    return `<div class="brkrow"><span class="bname" style="color:${s.hue}">${s.name}</span><span class="bval"><b>${ok}</b>/${items.length}</span><span class="bmini"><i style="width:${(ok/items.length*100).toFixed(1)}%;background:${s.hue}"></i></span></div>`;
+  }).join('');
+  const sheet=set.map((q,i)=>{
+    const c=ans[i]===undefined?'sk':(ans[i]===q.a?'ok':'bad');
+    return `<span class="dot ${c}" data-i="${i}" title="Q${i+1}"></span>`;
+  }).join('');
+  commit(right);
+  let h=`<div class="pbar"><i style="width:100%"></i></div>
+   <div class="qtop" style="margin-bottom:4px"><button class="ic" id="rbk" aria-label="Back">${I.back}</button><div class="qname">${esc(secName(cur.id))}</div><div class="qc">${set.length}</div></div>
+   <div class="score rise">
+    <div class="ringwrap">
+     <svg class="ring" viewBox="0 0 176 176" aria-hidden="true">
+      <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
+       <stop offset="0" stop-color="#8b6bff"/><stop offset=".55" stop-color="#38d6f5"/><stop offset="1" stop-color="#2fe6c8"/>
+      </linearGradient></defs>
+      <circle class="tk" cx="88" cy="88" r="66"/>
+      <circle class="pg" id="pg" cx="88" cy="88" r="66" style="stroke-dasharray:${C.toFixed(1)};stroke-dashoffset:${C.toFixed(1)}"/>
+     </svg>
+     <div class="sc"><div class="pct"><span id="cnt">0</span><em>%</em></div><div class="frac">${right} / ${set.length}</div></div>
+    </div>
+    <div class="verdict">${set.length-right===0?'Every answer correct':(set.length-right)+' to review'}</div>
+   </div>
+   <div class="brk">${brk}</div>
+   <div class="sheetwrap"><div class="sheet">${sheet}</div></div>`;
+  if(wrong.length){
+    h+=`<div class="sec-h"><span>To review</span><span>${wrong.length}</span></div><div class="miss">`+wrong.map((x,k)=>{
+      const q=x.q,i=x.i;
+      return `<div class="mitem" id="m${i}" style="--d:${k*45}ms">
+        <div class="mq"><span class="mqn">${i+1}</span>${esc(q.q)}</div>
+        <div class="ans good"><i>✓</i><span>${L[q.a]}. ${esc(q.o[q.a])}</span></div>
+        ${ans[i]!==undefined?`<div class="ans bad"><i>✕</i><span>${L[ans[i]]}. ${esc(q.o[ans[i]])}</span></div>`:`<div class="ans skip"><i>–</i><span>left blank</span></div>`}
+        ${q.e?`<div class="why">${esc(q.e)}</div>`:''}
+      </div>`;
+    }).join('')+`</div>`;
+  }
+  const wl=weakList().length;
+  h+=`<div class="again"><button class="navb ghostb" id="again">Back</button>${cur.id!=='weak'?`<button class="navb pri" id="retry">Run it again</button>`:''}</div>`;
+  if(wl)h+=`<div class="again"><button class="navb ghostb" id="wrev" style="flex:1">Review ${wl} missed question${wl>1?'s':''}</button></div>`;
+  h+=`<footer><span>by Yahia</span><span>${new Date().toLocaleDateString('en-GB',{day:'numeric',month:'short'})}</span></footer>`;
+  app.innerHTML=h;
+  document.getElementById('again').onclick=()=>{hap(6);go(menu)};
+  document.getElementById('rbk').onclick=()=>{hap(6);go(menu)};
+  const rt=document.getElementById('retry');if(rt)rt.onclick=()=>{hap(8);const id=cur.id,o=cur.o;go(()=>start(id,o))};
+  const wv=document.getElementById('wrev');if(wv)wv.onclick=()=>{hap(8);go(startWeak)};
+  app.querySelectorAll('.dot').forEach(d=>d.onclick=()=>{
+    const m=document.getElementById('m'+d.dataset.i);
+    if(m){hap(4);m.scrollIntoView({behavior:rm()?'auto':'smooth',block:'center'});m.classList.remove('flash');void m.offsetWidth;m.classList.add('flash')}
+  });
+  window.scrollTo({top:0});
+  const pg=document.getElementById('pg');
+  if(pg){if(rm())pg.style.transition='none';requestAnimationFrame(()=>requestAnimationFrame(()=>{pg.style.strokeDashoffset=off}))}
+  const el=document.getElementById('cnt');
+  if(el&&!rm()){const t0=performance.now(),dur=900;
+    const step=t=>{const k=Math.min(1,(t-t0)/dur);el.textContent=Math.round(pct*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)};
+    requestAnimationFrame(step);
+  }else if(el)el.textContent=pct;
+  if(pct>=70)setTimeout(confetti,420);
+}
+
+window.addEventListener('resize',()=>{if(document.querySelector('.qcard'))centerCard()});
+window.addEventListener('storage',e=>{if(e.key===KEY&&e.newValue){try{const raw=JSON.parse(e.newValue);if(raw&&raw.sig===SIG)db=Object.assign(blank(),raw)}catch(err){}}});
+window.addEventListener('pagehide',()=>{if(db.session)persist()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&db.session)persist()});
+document.addEventListener('keydown',e=>{
+  if(!document.querySelector('.qcard'))return;
+  const k=e.key;
+  if(k>='1'&&k<='4'){const j=+k-1;if(j<set[idx].o.length){pick(j)}}
+  if(k==='ArrowRight')next();
+  if(k==='ArrowLeft'&&idx>0){idx--;persist();go(render);window.scrollTo({top:0})}
+});
+menu();
+
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body></html>
